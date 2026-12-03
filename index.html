@@ -246,6 +246,64 @@ footer{max-width:1080px;margin:0 auto;padding:0 20px 34px;color:var(--muted);fon
   .hbar{grid-template-columns:96px 1fr 40px}
   .wordmark span{display:none}
 }
+/* ===== extras: founder line, card, benchmarks, deals, stats, admin ===== */
+.fnd{border-inline-start:5px solid var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--paper));border-radius:12px;padding:12px 14px}
+.fnd b{color:var(--ok)}
+.lead .fnd{margin-top:10px;font-size:15px;line-height:1.5;background:rgba(255,255,255,.1);color:#fff;border-inline-start-color:#7ef0bd}
+.lead .fnd b{color:#7ef0bd}
+.fnd-s{display:block;margin-top:6px;font-size:14px;color:var(--muted);line-height:1.45}
+.fnd-s b{color:var(--ok);font-weight:700}
+.cardbtn{font:inherit;font-size:14px;font-weight:700;border:0;border-radius:999px;padding:8px 16px;cursor:pointer;color:#fff;background:var(--grad);white-space:nowrap}
+.cardbtn:hover{filter:brightness(1.08)}
+.sec-h .cardbtn{margin-inline-start:auto}
+.stat{display:inline-flex;gap:10px;align-items:center;font-size:13px;color:var(--muted);font-family:var(--font-en);font-variant-numeric:tabular-nums}
+.likebtn[aria-pressed="true"]{background:#ffe3ec;border-color:#ff7aa2;color:#c2185b}
+:root[data-theme="dark"] .likebtn[aria-pressed="true"]{background:#3a1f2a;color:#ff9ab9}
+.wa{background:#1fa855!important;border-color:#1fa855!important;color:#fff!important}
+/* modal */
+.modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:16px;background:rgba(10,10,16,.62)}
+.modal[hidden]{display:none}
+.modal .box{background:var(--paper);color:var(--ink);border-radius:20px;max-width:520px;width:100%;max-height:94vh;overflow:auto;padding:18px;display:grid;gap:12px}
+.modal img{width:100%;border-radius:14px;display:block;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.modal .row2{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.modal h3{margin:0;font-size:19px}
+/* benchmarks */
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.bcard{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:grid;gap:6px;align-content:start}
+.bcard .val{font-family:var(--font-en);font-weight:900;font-size:28px;line-height:1.1;direction:ltr;text-align:right;unicode-bidi:plaintext;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bcard .met{font-weight:700;font-size:16px;line-height:1.35}
+.bcard .ctx{display:flex;gap:6px;flex-wrap:wrap}
+.bcard .ctx span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--muted)}
+.bcard .bsrc{font-size:13px;color:var(--muted)}
+.bcard .bact{display:flex;gap:6px;margin-top:4px}
+.bcard .bact .btn{padding:5px 12px;font-size:13px}
+/* deals */
+.dlayout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:14px;align-items:start}
+@media (max-width:900px){.dlayout{grid-template-columns:1fr}}
+.dkpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.dkpi{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.dkpi b{display:block;font-family:var(--font-en);font-weight:900;font-size:24px;line-height:1.1;font-variant-numeric:tabular-nums}
+.dkpi span{font-size:13px;color:var(--muted)}
+.dtbl td,.dtbl th{white-space:nowrap}
+.dtbl td.co{white-space:normal;min-width:180px}
+.dtbl td.co small{display:block;color:var(--muted);font-size:12.5px;line-height:1.35;margin-top:2px}
+.dtbl td.inv{white-space:normal;min-width:160px;font-size:13.5px}
+.stg{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 9px;font-family:var(--font-en);background:var(--blue-tint);color:var(--blue)}
+.stg.early{background:color-mix(in srgb,var(--ok) 16%,var(--paper));color:var(--ok)}
+.invlist{display:grid;gap:6px}
+.invlist button{font:inherit;font-size:14px;text-align:start;display:flex;justify-content:space-between;gap:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:10px;padding:6px 10px;cursor:pointer}
+.invlist button:hover{border-color:var(--violet)}
+.invlist .en{color:var(--muted)}
+/* most read */
+.mostread .row .rank{color:var(--violet)}
+/* admin */
+.akpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.cols{display:flex;align-items:flex-end;gap:2px;height:140px;padding-top:6px;border-bottom:1px solid var(--line)}
+.cols i{flex:1;background:var(--blue);border-radius:4px 4px 0 0;min-height:1px;position:relative;cursor:default}
+.cols i:hover{background:var(--violet)}
+.cols i:hover::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);background:var(--char);color:#fff;font-size:12px;white-space:nowrap;padding:3px 8px;border-radius:6px;z-index:2;font-style:normal}
+.axisl{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);font-family:var(--font-en);direction:ltr}
+.linkgen code{font-family:var(--font-en);font-size:13px;direction:ltr;unicode-bidi:isolate;background:var(--bg);padding:2px 6px;border-radius:6px}
 </style>
 <script>
 (function(){var r=document.documentElement,k="sbz-theme";
@@ -279,6 +337,8 @@ document.addEventListener("DOMContentLoaded",function(){lbl();document.getElemen
         <a href="#today" data-view="today">התקציר</a>
         <a href="#archive" data-view="archive">ארכיון וחיפוש</a>
         <a href="#trends" data-view="trends">מגמות</a>
+        <a href="#bench" data-view="bench">נתוני בנצ'מרק</a>
+        <a href="#deals" data-view="deals">רדאר גיוסים</a>
       </nav>
       <div class="datebox"><button type="button" id="themebtn" class="themebtn" aria-label="מצב כהה" title="מצב כהה / בהיר">◐</button><label for="datesel">תקציר מיום</label><select id="datesel" aria-label="בחר תאריך תקציר"></select></div>
     </div>
@@ -289,7 +349,7 @@ document.addEventListener("DOMContentLoaded",function(){lbl();document.getElemen
   <div id="status"></div>
   <section id="view" aria-live="polite"></section>
 </main>
-<footer><span>Seedbiz · התקציר היומי מתעדכן כל בוקר</span><span><span id="fresh"></span></span></footer>
+<footer><span>Seedbiz · התקציר היומי מתעדכן כל בוקר · נאספים נתוני צפייה אנונימיים בלבד</span><span><span id="fresh"></span></span></footer>
 
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drTitle" hidden></aside>
@@ -297,7 +357,7 @@ document.addEventListener("DOMContentLoaded",function(){lbl();document.getElemen
 
 <script>
 (function(){
-const COLS=["date","digestDate","source","topic","title","summary","relevance","tags","importance","mailLink","threadId","notes","expansion","articleLink","use"];
+const COLS=["date","digestDate","source","topic","title","summary","relevance","tags","importance","mailLink","threadId","notes","expansion","articleLink","use","founder"];
 let items=[],dates=[],currentDate=null,loaded=false,mcp=null,sample=null,lastQ="",insights={};
 let starred=(()=>{try{return new Set(JSON.parse(localStorage.getItem("sb_stars")||"[]"))}catch(e){return new Set()}})();
 const $=s=>document.querySelector(s);
@@ -336,7 +396,7 @@ function ingestInsights(res){
 }
 function showStatus(kind,msg,btn){const el=$("#status");if(!kind){el.innerHTML="";return}el.innerHTML=`<div class="banner ${kind==="bad"?"bad":""}"><span>${msg}</span>${btn?`<button id="stb">${btn.label}</button>`:""}</div>`;if(btn)$("#stb").addEventListener("click",btn.fn)}
 /* ---------- routing ---------- */
-function route(){const h=(location.hash||"").slice(1);if(h.startsWith("d-")){currentDate=h.slice(2);return"today"}return["today","archive","trends"].includes(h)?h:"today"}
+function route(){const h=(location.hash||"").slice(1);if(h.startsWith("d-")){currentDate=h.slice(2);return"today"}if(h.startsWith("i-")){PENDING=h.slice(2);return"today"}return["today","archive","trends","bench","deals"].includes(h)?h:"today"}
 window.addEventListener("hashchange",render);
 
 function hero(){
@@ -359,7 +419,11 @@ function render(){
   if(v==="today")box.innerHTML=todayView();
   if(v==="archive"){box.innerHTML=archiveView();bindArchive()}
   if(v==="trends"){box.innerHTML=trendsView();bindTrends()}
+  if(v==="bench"){box.innerHTML=benchView();if(BENCH)bindBench()}
+  if(v==="deals"){box.innerHTML=dealsView();if(DEALS)bindDeals()}
+  if(v==="today"){const cb=$("#cardBtn");if(cb)cb.addEventListener("click",()=>openCard(0))}
   bindOpeners(box);
+  openPending();
 }
 
 /* ---------- today ---------- */
@@ -373,7 +437,7 @@ function todayView(){
     :(day.length>3?day.slice(3,6):day.slice(0,3)).map(i=>({head:clip(i.title,60),text:clip(i.relevance||i.summary,110),idx:i.idx}));
   return `
   <section aria-label="3 דברים שחייבים לדעת" style="display:grid;gap:12px">
-    <div class="sec-h"><h2>3 דברים שחייבים לדעת</h2><span class="sub">התמצית של היום, בחצי דקה</span></div>
+    <div class="sec-h"><h2>3 דברים שחייבים לדעת</h2><span class="sub">התמצית של היום, בחצי דקה</span><button class="cardbtn" id="cardBtn">📸 כרטיס נתון היום</button></div>
     <div class="must">${must.map((m,n)=>`<button ${m.idx!=null?`data-open="${m.idx}"`:""}><span class="n en">0${n+1}</span><h3><mark>${esc(m.head)}</mark></h3><p>${esc(m.text)}</p></button>`).join("")}</div>
   </section>
   <section style="display:grid;gap:12px">
@@ -384,22 +448,24 @@ function todayView(){
         <h3>${esc(lead.title)}</h3>
         <p>${esc(lead.summary)}</p>
         ${lead.relevance?`<div class="seed"><b>לסידביז:</b> ${esc(lead.relevance)}</div>`:""}
+        ${fndLead(lead)}
         ${uses(lead)}
         <span class="go">לקריאה המלאה ←</span>
       </article>
       <div class="seconds">${seconds.map(i=>`<article class="story" data-open="${i.idx}" tabindex="0" role="button" aria-label="פתח: ${esc(i.title)}">
         <div class="meta">${srcLine(i)} ${sig(i.importance)}</div>
-        <h3>${esc(i.title)}</h3><p>${esc(i.summary)}</p>${uses(i)}<span class="go">לקריאה המלאה ←</span></article>`).join("")}</div>
+        <h3>${esc(i.title)}</h3><p>${esc(i.summary)}</p>${fndShort(i)}${uses(i)}<span class="go">לקריאה המלאה ←</span></article>`).join("")}</div>
     </div>
   </section>
   ${wire.length?`<section style="display:grid;gap:12px">
     <div class="sec-h"><h2>עוד מהיום</h2><span class="sub">${wire.length} פריטים, מהחשוב לפחות חשוב</span></div>
     <div class="wire">${wire.map((i,n)=>row(i,n+4)).join("")}</div>
-  </section>`:""}`;
+  </section>`:""}
+  ${mostRead()}`;
 }
 function row(i,rank,showDate){
   return `<button class="row" data-open="${i.idx}"><span class="rank en">${rank!=null?String(rank).padStart(2,"0"):"·"}</span>
-  <span><h4>${esc(i.title)}</h4><span class="t">${srcLine(i)}<span class="topicchip">${esc(i.topic)}</span>${sig(i.importance)}${showDate?`<span>${short(i.digestDate)}</span>`:""}${starred.has(i.key)?"<span>★</span>":""}</span></span>
+  <span><h4>${esc(i.title)}</h4><span class="t">${srcLine(i)}<span class="topicchip">${esc(i.topic)}</span>${sig(i.importance)}${showDate?`<span>${short(i.digestDate)}</span>`:""}${statLine(i)}${starred.has(i.key)?"<span>★</span>":""}</span></span>
   <span class="arrow">←</span></button>`;
 }
 
@@ -423,9 +489,11 @@ function openDrawer(idx){
     <div class="dr-body">
       <p class="lede">${esc(it.summary)}</p>
       ${it.relevance?`<div class="callout"><b>מה זה אומר לסידביז:</b> ${esc(it.relevance)}</div>`:""}
+      ${fndDrawer(it)}
       <div class="dr-sec"><h4>הסיפור המלא</h4>${it.expansion?`<p>${esc(it.expansion)}</p>`:`<p style="color:var(--muted)">אין הרחבה לפריט הזה.</p>`}</div>
       ${uses(it)}
       ${it.tags?`<div class="tags">${it.tags.split(",").map(t=>t.trim()).filter(Boolean).map(t=>`<span class="tag"><bdi>#${esc(t)}</bdi></span>`).join("")}</div>`:""}
+      ${drawerExtras(it)}
       ${it.articleLink?`<div class="dr-sec"><h4>להמשך קריאה</h4><div class="links">
         <a class="btn solid" href="${esc(it.articleLink)}" target="_blank" rel="noopener">לכתבה המקורית ↗</a>
       </div></div>`:""}
@@ -433,6 +501,7 @@ function openDrawer(idx){
     </div>`;
   d.hidden=false;requestAnimationFrame(()=>{d.classList.add("on");$("#scrim").classList.add("on")});
   $("#drClose").addEventListener("click",closeDrawer);
+  bindDrawerExtras(it);
   if(0)$("#drStar").addEventListener("click",e=>{const b=e.currentTarget;if(starred.has(it.key))starred.delete(it.key);else starred.add(it.key);saveStars();const s=starred.has(it.key);b.setAttribute("aria-pressed",s);b.textContent=s?"★ שמור":"☆ שמור לאחר כך";toast(s?"נשמר":"הוסר מהשמורים")});
   $("#drClose").focus();
 }
@@ -501,13 +570,297 @@ function trendsView(){
 }
 function bindTrends(){document.querySelectorAll("[data-tag]").forEach(a=>a.addEventListener("click",()=>{arch={q:a.dataset.tag,topic:"",use:"",min:1,star:false}}))}
 
+/* ---------- extras: founder line, daily card, benchmarks, deals radar, stats ---------- */
+const IS_PUBLIC=true;
+const SITE="https://seedbiz-venture-brief.github.io/";
+const hid=s=>{let h=5381;for(const ch of String(s)){h=(Math.imul(h,33)+ch.codePointAt(0))>>>0}return h.toString(36)};
+const itemId=it=>it._id||(it._id=hid((it.digestDate||"")+"|"+it.title));
+let BENCH=null,DEALS=null,STATS={items:{},top7:[]},DASH=null,PENDING=null;
+const lsGet=(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}};
+const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const LIKES=new Set(lsGet("sb_likes",[]));
+const fmtN=n=>n>=1000?(n/1000).toFixed(n>=10000?0:1)+"K":String(n);
+
+/* ---- tracking (public edition only, anonymous) ---- */
+const TRK={q:[],url:"",t:null,off:false,src:"",ref:"",sid:"",seen:{}};
+(function(){
+  if(!IS_PUBLIC)return;
+  const p=new URLSearchParams(location.search);
+  if(p.get("notrack")==="1")lsSet("sb_notrack",1);
+  if(p.get("notrack")==="0")lsSet("sb_notrack",0);
+  TRK.off=!!lsGet("sb_notrack",0);
+  TRK.sid=lsGet("sb_sid","")||(()=>{const s=Math.random().toString(36).slice(2,12);lsSet("sb_sid",s);return s})();
+  let host="";try{host=document.referrer?new URL(document.referrer).hostname.replace(/^www\./,""):""}catch(e){}
+  if(host===location.hostname)host="";
+  const tag=p.get("src")||p.get("utm_source")||"";
+  const cls=h=>/whatsapp|wa\.me/.test(h)?"whatsapp":/facebook|fb\./.test(h)?"facebook":/linkedin|lnkd/.test(h)?"linkedin":/google\./.test(h)?"google":/t\.co$|twitter|x\.com/.test(h)?"x":/mail|outlook/.test(h)?"email":h?"אתר אחר":"";
+  let first="";try{first=sessionStorage.getItem("sb_src")||""}catch(e){}
+  TRK.src=first||tag||cls(host)||"ישיר";TRK.ref=host;
+  try{sessionStorage.setItem("sb_src",TRK.src);TRK.seen=JSON.parse(sessionStorage.getItem("sb_seen")||"{}")}catch(e){}
+  if(tag||p.get("notrack")){try{p.delete("src");p.delete("utm_source");p.delete("notrack");const q=p.toString();history.replaceState(null,"",location.pathname+(q?"?"+q:"")+location.hash)}catch(e){}}
+  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")flushTrack()});
+  window.addEventListener("pagehide",flushTrack);
+})();
+function track(t,o){
+  if(!IS_PUBLIC||TRK.off)return;
+  TRK.q.push(Object.assign({t},o||{}));
+  if(TRK.q.length>=15)flushTrack();else{clearTimeout(TRK.t);TRK.t=setTimeout(flushTrack,4000)}
+}
+function flushTrack(){
+  if(!TRK.url||!TRK.q.length)return;
+  const ev=TRK.q.splice(0,40);
+  const body=JSON.stringify({s:TRK.sid,src:TRK.src,ref:TRK.ref,dev:/Mobi|Android|iPhone/i.test(navigator.userAgent)?"mobile":"desktop",tz:(Intl.DateTimeFormat().resolvedOptions().timeZone||""),ev});
+  try{if(!(navigator.sendBeacon&&navigator.sendBeacon(TRK.url,new Blob([body],{type:"text/plain"}))))fetch(TRK.url,{method:"POST",body,mode:"no-cors",keepalive:true}).catch(()=>{})}catch(e){}
+}
+const trackItem=(t,it,extra)=>track(t,Object.assign({id:itemId(it),ti:it.title,d:it.digestDate},extra||{}));
+function viewed(it){const id=itemId(it);if(TRK.seen[id])return;TRK.seen[id]=1;try{sessionStorage.setItem("sb_seen",JSON.stringify(TRK.seen))}catch(e){}trackItem("view",it);const s=STATS.items[id]||(STATS.items[id]=[0,0]);s[0]++}
+const counts=it=>{const s=STATS.items[itemId(it)]||[0,0];return{v:s[0]||0,l:s[1]||0}};
+const statLine=it=>{if(!IS_PUBLIC)return"";const c=counts(it);return c.v||c.l?`<span class="stat" aria-label="${c.v} צפיות, ${c.l} לייקים">${c.v?`👁 ${fmtN(c.v)}`:""}${c.l?` <span>♥ ${fmtN(c.l)}</span>`:""}</span>`:""};
+
+/* ---- founder line ---- */
+const fndLead=it=>it.founder?`<div class="fnd"><b>מה זה אומר ליזם:</b> ${esc(it.founder)}</div>`:"";
+const fndDrawer=it=>it.founder?`<div class="fnd"><b>מה זה אומר ליזם:</b> ${esc(it.founder)}</div>`:"";
+const fndShort=it=>it.founder?`<span class="fnd-s"><b>ליזם:</b> ${esc(it.founder)}</span>`:"";
+
+/* ---- drawer extras: like + share ---- */
+function drawerExtras(it){
+  const liked=LIKES.has(itemId(it));
+  const c=counts(it);
+  return `<div class="dr-sec"><h4>שתף ודרג</h4><div class="links">
+    <button class="btn wa" id="drWa">שתף בוואטסאפ</button>
+    ${IS_PUBLIC?`<button class="btn likebtn" id="drLike" aria-pressed="${liked}">${liked?"♥":"♡"} אהבתי${c.l?` · <span class="en">${fmtN(c.l)}</span>`:""}</button>`:""}
+    <button class="btn" id="drLink">העתק קישור</button>
+  </div>${IS_PUBLIC&&c.v?`<p class="stat" style="margin:8px 0 0">👁 ${fmtN(c.v)} צפיות</p>`:""}</div>`;
+}
+const itemUrl=(it,src)=>SITE+"?src="+src+"#i-"+itemId(it);
+function bindDrawerExtras(it){
+  const wa=$("#drWa");if(wa)wa.addEventListener("click",()=>{
+    const txt=`*${it.title}*\n\n${it.founder?"💡 "+it.founder+"\n\n":""}${it.summary}\n\n${itemUrl(it,"wa-share")}`;
+    window.open("https://wa.me/?text="+encodeURIComponent(txt),"_blank","noopener");trackItem("share",it,{tab:"whatsapp"})});
+  const ln=$("#drLink");if(ln)ln.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(itemUrl(it,"link"));toast("הקישור הועתק")}catch(e){toast(itemUrl(it,"link"))}trackItem("share",it,{tab:"link"})});
+  const lk=$("#drLike");if(lk)lk.addEventListener("click",()=>{
+    const id=itemId(it),s=STATS.items[id]||(STATS.items[id]=[0,0]);
+    if(LIKES.has(id)){LIKES.delete(id);s[1]=Math.max(0,s[1]-1);trackItem("unlike",it)}else{LIKES.add(id);s[1]++;trackItem("like",it)}
+    lsSet("sb_likes",[...LIKES]);const on=LIKES.has(id);
+    lk.setAttribute("aria-pressed",on);lk.innerHTML=`${on?"♥":"♡"} אהבתי${s[1]?` · <span class="en">${fmtN(s[1])}</span>`:""}`;
+  });
+  if(IS_PUBLIC)viewed(it);
+}
+
+/* ---- deep link #i-<id> ---- */
+function openPending(){
+  if(!PENDING||!loaded)return;
+  const it=items.find(i=>itemId(i)===PENDING);
+  if(!it){if(window.__ensureAll){const p=PENDING;window.__ensureAll(true).then(x=>{if(x&&PENDING===p)openPending();else PENDING=null})}else PENDING=null;return}
+  PENDING=null;if(currentDate!==it.digestDate){currentDate=it.digestDate;render()}
+  setTimeout(()=>openDrawer(it.idx),60);
+}
+
+/* ---- most read this week (public) ---- */
+function mostRead(){
+  if(!IS_PUBLIC||!STATS.top7||!STATS.top7.length)return"";
+  const list=STATS.top7.map(id=>items.find(i=>itemId(i)===id)).filter(Boolean).slice(0,5);
+  if(list.length<3)return"";
+  return `<section class="mostread" style="display:grid;gap:12px"><div class="sec-h"><h2>הכי נקרא השבוע</h2><span class="sub">מה שהקהילה פתחה הכי הרבה ב-7 הימים האחרונים</span></div>
+  <div class="wire">${list.map((i,n)=>row(i,n+1,true)).join("")}</div></section>`;
+}
+
+async function saveFile(name,blob){
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+}
+/* ---- daily card ("נתון היום") ---- */
+let cardIdx=0;
+function cardData(n){
+  const ins=(insights[currentDate]||[]);
+  if(ins.length){const x=ins[Math.min(n,ins.length-1)];const it=items.find(i=>i.digestDate===currentDate&&i.title===x.link);return{head:x.head,text:x.text,src:it?it.source:"",it}}
+  const day=items.filter(i=>i.digestDate===currentDate).sort((a,b)=>b.importance-a.importance);const it=day[n]||day[0];
+  return it?{head:it.title,text:it.founder||it.summary.split(/(?<=[.!?])\s/)[0],src:it.source,it}:null;
+}
+function wrapLines(ctx,text,maxW){
+  const words=String(text).split(/\s+/),lines=[];let cur="";
+  words.forEach(w=>{const t=cur?cur+" "+w:w;if(ctx.measureText(t).width>maxW&&cur){lines.push(cur);cur=w}else cur=t});
+  if(cur)lines.push(cur);return lines;
+}
+async function drawCard(n){
+  const c=cardData(n);if(!c)return null;
+  try{await Promise.all([document.fonts.load('900 80px "Heebo"'),document.fonts.load('400 40px "Heebo"'),document.fonts.load('900 60px "Archivo"')])}catch(e){}
+  const W=1080,H=1350,cv=document.createElement("canvas");cv.width=W;cv.height=H;const x=cv.getContext("2d");
+  x.fillStyle="#1c1c22";x.fillRect(0,0,W,H);
+  const g=x.createRadialGradient(W*.9,H*.05,40,W*.9,H*.05,900);g.addColorStop(0,"rgba(164,86,255,.55)");g.addColorStop(1,"rgba(164,86,255,0)");x.fillStyle=g;x.fillRect(0,0,W,H);
+  const g2=x.createRadialGradient(W*.05,H*.98,40,W*.05,H*.98,800);g2.addColorStop(0,"rgba(6,72,208,.5)");g2.addColorStop(1,"rgba(6,72,208,0)");x.fillStyle=g2;x.fillRect(0,0,W,H);
+  const bar=x.createLinearGradient(0,0,W,0);bar.addColorStop(0,"#0648d0");bar.addColorStop(1,"#a456ff");x.fillStyle=bar;x.fillRect(0,0,W,14);
+  const owl=document.querySelector(".owlmark");
+  x.direction="ltr";x.textAlign="left";x.fillStyle="#fff";x.font='900 52px "Archivo","Heebo",sans-serif';x.fillText("Seedbiz",80,130);
+  const sw=x.measureText("Seedbiz").width;x.fillStyle="#a456ff";x.fillText(".",80+sw,130);
+  if(owl&&owl.complete&&owl.naturalWidth){const h=70,w=owl.naturalWidth/owl.naturalHeight*h;try{x.drawImage(owl,W-80-w,72,w,h)}catch(e){}}
+  x.direction="rtl";x.textAlign="right";
+  x.fillStyle="#c9a8ff";x.font='700 38px "Heebo",sans-serif';x.fillText("נתון היום · "+short(currentDate),W-80,250);
+  let fs=92;x.font=`900 ${fs}px "Heebo",sans-serif`;let L=wrapLines(x,c.head,W-160);
+  while(L.length>5&&fs>60){fs-=6;x.font=`900 ${fs}px "Heebo",sans-serif`;L=wrapLines(x,c.head,W-160)}
+  x.font='400 44px "Heebo",sans-serif';const T=wrapLines(x,c.text,W-160).slice(0,5);
+  const hH=L.length*fs*1.18,tH=T.length*62+(c.src?70:0),total=hH+110+tH,top=300,bottom=H-190;
+  let y=top+Math.max(0,(bottom-top-total)/2)+fs*.9;
+  x.fillStyle="#fff";x.font=`900 ${fs}px "Heebo",sans-serif`;L.forEach(l=>{x.fillText(l,W-80,y);y+=fs*1.18});
+  y+=10;x.fillStyle=bar;x.fillRect(W-80-140,y,140,8);y+=90;
+  x.fillStyle="#d8d6e4";x.font='400 44px "Heebo",sans-serif';T.forEach(l=>{x.fillText(l,W-80,y);y+=62});
+  if(c.src){x.fillStyle="#8f8da0";x.font='400 30px "Heebo",sans-serif';x.fillText("מקור: "+c.src,W-80,y+20)}
+  x.fillStyle="rgba(255,255,255,.08)";x.fillRect(0,H-170,W,170);
+  x.fillStyle="#fff";x.font='700 36px "Heebo",sans-serif';x.fillText("התקציר היומי לקהילת היזמים של Seedbiz",W-80,H-100);
+  x.fillStyle="#c9a8ff";x.font='700 30px "Archivo","Heebo",sans-serif';x.direction="ltr";x.textAlign="right";x.fillText("seedbiz-venture-brief.github.io",W-80,H-50);
+  return{cv,c};
+}
+function cardModal(){
+  let m=$("#cardModal");
+  if(!m){m=document.createElement("div");m.id="cardModal";m.className="modal";m.hidden=true;m.setAttribute("role","dialog");m.setAttribute("aria-modal","true");document.body.appendChild(m);
+    m.addEventListener("click",e=>{if(e.target===m)m.hidden=true});window.addEventListener("hashchange",()=>{m.hidden=true});document.addEventListener("keydown",e=>{if(e.key==="Escape")m.hidden=true})}
+  return m;
+}
+async function openCard(n){
+  cardIdx=n||0;const m=cardModal();const ins=(insights[currentDate]||[]);
+  m.innerHTML=`<div class="box"><div class="row2"><h3>כרטיס נתון היום</h3><button class="btn" id="cmX" style="margin-inline-start:auto">סגור ✕</button></div>
+  ${ins.length>1?`<div class="facets">${ins.slice(0,3).map((x,i)=>`<button class="facet" data-ci="${i}" aria-pressed="${i===cardIdx}">נתון ${i+1}</button>`).join("")}</div>`:""}
+  <div id="cmImg" class="skeleton" style="aspect-ratio:4/5"></div>
+  <div class="row2"><button class="btn wa" id="cmShare">שתף בוואטסאפ</button><button class="btn" id="cmDl">הורד תמונה</button><button class="btn" id="cmTxt">העתק טקסט</button></div>
+  <p style="margin:0;font-size:13px;color:var(--muted)">בטלפון, "שתף" שולח את התמונה ישירות לוואטסאפ. אם זה לא עובד, הורד את התמונה (או לחיצה ארוכה עליה) ושלח אותה.</p></div>`;
+  m.hidden=false;$("#cmX").addEventListener("click",()=>m.hidden=true);
+  m.querySelectorAll("[data-ci]").forEach(b=>b.addEventListener("click",()=>openCard(+b.dataset.ci)));
+  const r=await drawCard(cardIdx);if(!r){$("#cmImg").outerHTML=`<div class="empty">אין נתון ליום הזה.</div>`;return}
+  const url=r.cv.toDataURL("image/png");$("#cmImg").outerHTML=`<img id="cmImg" src="${url}" alt="${esc(r.c.head)}">`;
+  const fname=`seedbiz-${currentDate}-${cardIdx+1}.png`;
+  const msg=`📊 *${r.c.head}*\n${r.c.text}\n\nעוד בתקציר היומי: ${SITE}?src=card`;
+  const it=r.c.it||{title:r.c.head,digestDate:currentDate};
+  $("#cmDl").addEventListener("click",()=>{r.cv.toBlob(b=>saveFile(fname,b),"image/png");trackItem("card",it,{tab:"download"})});
+  $("#cmTxt").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(msg);toast("הטקסט הועתק")}catch(e){toast("ההעתקה חסומה כאן")}});
+  $("#cmShare").addEventListener("click",async()=>{
+    trackItem("card",it,{tab:"share"});
+    try{const blob=await new Promise(res=>r.cv.toBlob(res,"image/png"));const file=new File([blob],fname,{type:"image/png"});
+      if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:msg});return}}catch(e){if(e&&e.name==="AbortError")return}
+    window.open("https://wa.me/?text="+encodeURIComponent(msg),"_blank","noopener");toast("הורד את התמונה וצרף אותה להודעה");
+  });
+}
+
+/* ---- benchmarks ---- */
+const BCOLS=["date","cat","metric","value","stage","period","source","title","link","note"];
+const DCOLS=["date","company","amount","val","stage","sector","investors","country","desc","source","title","link"];
+const toObjs=(rows,cols,skipHeader)=>(rows||[]).slice(skipHeader?1:0).filter(r=>r&&(r[1]||r[2])).map(r=>{const o={};cols.forEach((c,j)=>o[c]=r[j]==null?"":String(r[j]).trim());return o});
+function setBench(rows,hdr){BENCH=toObjs(rows,BCOLS,hdr).sort((a,b)=>b.date.localeCompare(a.date));if(route()==="bench")render()}
+function setDeals(rows,hdr){DEALS=toObjs(rows,DCOLS,hdr).map(d=>Object.assign(d,{amt:parseFloat(String(d.amount).replace(/[^\d.]/g,""))||0,valn:parseFloat(String(d.val).replace(/[^\d.]/g,""))||0,stg:normStage(d.stage)})).sort((a,b)=>b.date.localeCompare(a.date)||b.amt-a.amt);if(route()==="deals")render()}
+const STAGES=["Pre-seed","Seed","Series A","Series B","Series C+","Growth","אחר"];
+function normStage(s){s=String(s||"").toLowerCase();if(/pre.?seed|טרום/.test(s))return"Pre-seed";if(/seed|סיד/.test(s))return"Seed";if(/series a\b|סבב a|^a$/.test(s))return"Series A";if(/series b\b|^b$/.test(s))return"Series B";if(/series [c-z]|^[c-z]$/.test(s))return"Series C+";if(/growth|late|pre.?ipo|צמיחה/.test(s))return"Growth";return"אחר"}
+const isEarly=s=>["Pre-seed","Seed","Series A"].includes(s);
+let bf={q:"",cat:"",stage:""};
+function benchView(){
+  if(!BENCH)return`<div class="sec-h"><h2>נתוני בנצ'מרק מהתעשייה</h2></div><div class="skeleton" style="height:240px"></div>`;
+  const cats=[...new Set(BENCH.map(b=>b.cat).filter(Boolean))].sort();
+  const stages=[...new Set(BENCH.map(b=>b.stage).filter(Boolean))].sort();
+  const f=(k,v,l)=>`<button class="facet" data-bk="${k}" data-v="${esc(v)}" aria-pressed="${bf[k]===v}">${esc(l)}</button>`;
+  return `<div class="sec-h"><h2>נתוני בנצ'מרק מהתעשייה</h2><span class="sub">המספרים שעלו בתקצירים: מכפילים, תנאי השקעה, צמיחה ושוק. כל נתון עם מקור, מוכן להעתקה</span></div>
+  <div class="searchbar"><input type="search" id="bq" placeholder="חפש: SAFE, ARR, Seed, מכפיל…" value="${esc(bf.q)}" aria-label="חיפוש בנתונים">
+    <div class="facetrow"><span class="lbl">תחום</span><div class="facets">${f("cat","","הכול")}${cats.map(c=>f("cat",c,c)).join("")}</div></div>
+    ${stages.length?`<div class="facetrow"><span class="lbl">שלב</span><div class="facets">${f("stage","","הכול")}${stages.map(c=>f("stage",c,c)).join("")}</div></div>`:""}
+  </div><div class="count" id="bcount"></div><div class="bgrid" id="blist"></div>`;
+}
+function bindBench(){
+  const upd=()=>{
+    const w=bf.q.toLowerCase().split(/\s+/).filter(Boolean);
+    const list=BENCH.filter(b=>(!bf.cat||b.cat===bf.cat)&&(!bf.stage||b.stage===bf.stage)&&w.every(t=>(b.metric+" "+b.value+" "+b.stage+" "+b.cat+" "+b.source+" "+b.note).toLowerCase().includes(t)));
+    $("#bcount").textContent=list.length?`${list.length} נתונים`:"";
+    $("#blist").innerHTML=list.length?list.slice(0,300).map((b,n)=>{const it=items.find(i=>i.title===b.title);return `<div class="bcard"><div class="val">${esc(b.value)}</div><div class="met">${esc(b.metric)}</div>
+      <div class="ctx">${b.stage?`<span>${esc(b.stage)}</span>`:""}${b.period?`<span>${esc(b.period)}</span>`:""}${b.cat?`<span>${esc(b.cat)}</span>`:""}</div>
+      ${b.note?`<div class="bsrc">${esc(b.note)}</div>`:""}<div class="bsrc">מקור: ${esc(b.source||"")} · ${short(b.date)}</div>
+      <div class="bact"><button class="btn" data-bc="${n}">העתק</button>${it?`<button class="btn" data-goto="${it.idx}">לפריט</button>`:b.link?`<a class="btn" href="${esc(b.link)}" target="_blank" rel="noopener">למקור ↗</a>`:""}</div></div>`}).join(""):`<div class="empty">אין נתונים שמתאימים לסינון.</div>`;
+    $("#blist").querySelectorAll("[data-bc]").forEach(btn=>btn.addEventListener("click",async()=>{const b=list[+btn.dataset.bc];
+      const txt=`${b.metric}: ${b.value}${b.stage?` (${b.stage}${b.period?", "+b.period:""})`:b.period?` (${b.period})`:""}\nמקור: ${b.source}${b.link?" – "+b.link:""}`;
+      try{await navigator.clipboard.writeText(txt);toast("הנתון הועתק")}catch(e){toast("ההעתקה חסומה כאן")}track("copy",{id:hid(b.metric+b.value),ti:b.metric,d:b.date,tab:"bench"})}));
+    bindOpeners($("#blist"));
+  };
+  const q=$("#bq");q.addEventListener("input",()=>{bf.q=q.value;upd()});
+  document.querySelectorAll("[data-bk]").forEach(b=>b.addEventListener("click",()=>{bf[b.dataset.bk]=b.dataset.v;document.querySelectorAll(`[data-bk="${b.dataset.bk}"]`).forEach(x=>x.setAttribute("aria-pressed",x===b));upd()}));
+  upd();
+}
+
+/* ---- deals radar ---- */
+let df={q:"",stages:["Pre-seed","Seed","Series A"],sector:"",il:false,days:90};
+const money=n=>!n?"—":n>=1000?"$"+(n/1000).toFixed(n>=10000?0:1)+"B":"$"+(n<10?n.toFixed(1).replace(/\.0$/,""):Math.round(n))+"M";
+function dealsView(){
+  if(!DEALS)return`<div class="sec-h"><h2>רדאר גיוסים</h2></div><div class="skeleton" style="height:240px"></div>`;
+  const sectors=[...new Set(DEALS.map(d=>d.sector).filter(Boolean))].sort();
+  const sb=s=>`<button class="facet" data-st="${s}" aria-pressed="${df.stages.includes(s)}">${s}</button>`;
+  return `<div class="sec-h"><h2>רדאר גיוסים</h2><span class="sub">כל סבב שהוזכר בתקצירים · ברירת המחדל: Pre-seed עד Series A</span></div>
+  <div class="searchbar"><input type="search" id="dq" placeholder="חפש חברה או משקיע: Sequoia, Index, a16z…" value="${esc(df.q)}" aria-label="חיפוש גיוסים">
+    <div class="facetrow"><span class="lbl">שלב</span><div class="facets">${STAGES.map(sb).join("")}</div></div>
+    <div class="facetrow"><span class="lbl">תחום</span><div class="facets"><button class="facet" data-sec="" aria-pressed="${!df.sector}">הכול</button>${sectors.map(s=>`<button class="facet" data-sec="${esc(s)}" aria-pressed="${df.sector===s}">${esc(s)}</button>`).join("")}</div></div>
+    <div class="facetrow"><span class="lbl">תקופה</span><div class="facets">${[[30,"30 יום"],[90,"90 יום"],[0,"הכול"]].map(([v,l])=>`<button class="facet" data-days="${v}" aria-pressed="${df.days===v}">${l}</button>`).join("")}<button class="facet" id="dil" aria-pressed="${df.il}">🇮🇱 רק ישראל</button></div></div>
+  </div>
+  <div class="dlayout"><div style="display:grid;gap:12px;min-width:0"><div class="dkpis" id="dk"></div>
+    <div class="row2" style="display:flex;gap:8px;align-items:center"><span class="count" id="dcount" style="margin:0"></span><button class="btn" id="dcsv" style="margin-inline-start:auto">ייצוא לאקסל (CSV)</button></div>
+    <div class="tbl"><table class="dtbl"><thead><tr><th>תאריך</th><th>חברה</th><th>שלב</th><th>סכום</th><th>שווי</th><th>תחום</th><th>משקיעים</th><th>מדינה</th></tr></thead><tbody id="dlist"></tbody></table></div></div>
+    <aside class="panel" style="gap:10px"><span class="eyebrow">Active investors</span><h3>המשקיעים הפעילים</h3><p style="margin:0;color:var(--muted);font-size:13.5px">לפי מספר הסבבים בסינון הנוכחי. לחיצה מסננת את הטבלה.</p><div class="invlist" id="dinv"></div></aside></div>`;
+}
+function bindDeals(){
+  const D=86400000,last=DEALS.length?new Date(DEALS[0].date+"T00:00:00").getTime():Date.now();
+  let cur=[];
+  const upd=()=>{
+    const w=df.q.toLowerCase().split(/\s+/).filter(Boolean);
+    cur=DEALS.filter(d=>df.stages.includes(d.stg)&&(!df.sector||d.sector===df.sector)&&(!df.il||/ישראל|israel/i.test(d.country))&&(!df.days||last-new Date(d.date+"T00:00:00").getTime()<=df.days*D)&&w.every(t=>(d.company+" "+d.investors+" "+d.desc+" "+d.sector).toLowerCase().includes(t)));
+    const amts=cur.map(d=>d.amt).filter(Boolean).sort((a,b)=>a-b),med=amts.length?amts[Math.floor(amts.length/2)]:0;
+    const inv={};cur.forEach(d=>d.investors.split(/[,،;]|\s+ו(?=[A-Za-z])/).map(s=>s.replace(/\(.*?\)/g,"").trim()).filter(s=>s&&s.length>1).forEach(s=>inv[s]=(inv[s]||0)+1));
+    const top=Object.entries(inv).sort((a,b)=>b[1]-a[1]).slice(0,14);
+    $("#dk").innerHTML=`<div class="dkpi"><b>${cur.length}</b><span>סבבים</span></div><div class="dkpi"><b>${money(med)}</b><span>סכום חציוני</span></div><div class="dkpi"><b>${Object.keys(inv).length}</b><span>משקיעים שונים</span></div>`;
+    $("#dcount").textContent=cur.length?`${cur.length} סבבים`:"";
+    $("#dlist").innerHTML=cur.length?cur.slice(0,400).map(d=>`<tr><td class="n">${short(d.date)}</td><td class="co"><b>${esc(d.company)}</b>${d.desc?`<small>${esc(d.desc)}</small>`:""}</td><td><span class="stg ${isEarly(d.stg)?"early":""}">${esc(d.stage||d.stg)}</span></td><td class="n">${money(d.amt)}</td><td class="n">${money(d.valn)}</td><td>${esc(d.sector)}</td><td class="inv">${esc(d.investors)}</td><td>${esc(d.country)}</td></tr>`).join(""):`<tr><td colspan="8"><div class="empty">אין סבבים שמתאימים לסינון.</div></td></tr>`;
+    $("#dinv").innerHTML=top.length?top.map(([n,c])=>`<button data-inv="${esc(n)}"><span>${esc(n)}</span><span class="en">${c}</span></button>`).join(""):`<span style="color:var(--muted);font-size:14px">אין נתונים.</span>`;
+    $("#dinv").querySelectorAll("[data-inv]").forEach(b=>b.addEventListener("click",()=>{df.q=b.dataset.inv;$("#dq").value=df.q;upd()}));
+  };
+  $("#dq").addEventListener("input",e=>{df.q=e.target.value;upd()});
+  document.querySelectorAll("[data-st]").forEach(b=>b.addEventListener("click",()=>{const s=b.dataset.st;df.stages=df.stages.includes(s)?df.stages.filter(x=>x!==s):[...df.stages,s];b.setAttribute("aria-pressed",df.stages.includes(s));upd()}));
+  document.querySelectorAll("[data-sec]").forEach(b=>b.addEventListener("click",()=>{df.sector=b.dataset.sec;document.querySelectorAll("[data-sec]").forEach(x=>x.setAttribute("aria-pressed",x===b));upd()}));
+  document.querySelectorAll("[data-days]").forEach(b=>b.addEventListener("click",()=>{df.days=+b.dataset.days;document.querySelectorAll("[data-days]").forEach(x=>x.setAttribute("aria-pressed",x===b));upd()}));
+  $("#dil").addEventListener("click",e=>{df.il=!df.il;e.currentTarget.setAttribute("aria-pressed",df.il);upd()});
+  $("#dcsv").addEventListener("click",()=>{
+    const q=v=>`"${String(v==null?"":v).replace(/"/g,'""')}"`;
+    const csv="﻿"+[["תאריך","חברה","שלב","סכום (מיליון $)","שווי (מיליון $)","תחום","משקיעים","מדינה","תיאור","מקור"].map(q).join(","),...cur.map(d=>[d.date,d.company,d.stage||d.stg,d.amt||"",d.valn||"",d.sector,d.investors,d.country,d.desc,d.source].map(q).join(","))].join("\n");
+    saveFile("seedbiz-funding-radar.csv",new Blob([csv],{type:"text/csv;charset=utf-8"}));track("copy",{tab:"deals-csv"});
+  });
+  upd();
+}
+
+/* ---- admin dashboard (private edition only) ---- */
+function adminView(){
+  if(IS_PUBLIC)return"";
+  if(!DASH)return`<div class="sec-h"><h2>דשבורד כניסות</h2><span class="sub">גלוי רק לך</span></div><div class="panel"><p style="margin:0">עדיין אין נתוני כניסות. הם יופיעו אחרי שה-Apps Script המעודכן יותקן ויתחיל לרוץ (כל 15 דקות).</p></div>`;
+  const d=DASH,daily=d.daily||[],last30=daily.slice(-30),sum=(a,i)=>a.reduce((s,r)=>s+(r[i]||0),0);
+  const cols=(arr,i,lbl)=>{const mx=Math.max(1,...arr.map(r=>r[i]||0));return `<div class="cols" role="img" aria-label="${lbl}">${arr.map(r=>`<i style="height:${(r[i]||0)/mx*100}%" data-tip="${short(r[0])}: ${r[i]||0}"></i>`).join("")}</div><div class="axisl"><span>${short(arr[0]&&arr[0][0])}</span><span>${short(arr[arr.length-1]&&arr[arr.length-1][0])}</span></div>`};
+  const hb=(obj,lim)=>{const e=Object.entries(obj||{}).sort((a,b)=>b[1]-a[1]).slice(0,lim||10),mx=Math.max(1,...e.map(x=>x[1]));return e.length?e.map(([k,v])=>`<div class="hbar"><span>${esc(k)}</span><span class="tr"><span class="fl" style="display:block;width:${v/mx*100}%"></span></span><span class="v">${v}</span></div>`).join(""):`<p style="margin:0;color:var(--muted)">אין עדיין נתונים.</p>`};
+  const hours=(d.hours||[]).map((v,h)=>[String(h).padStart(2,"0")+":00",v]);
+  const hmx=Math.max(1,...hours.map(x=>x[1]));
+  return `<div class="sec-h"><h2>דשבורד כניסות</h2><span class="sub">גלוי רק לך · עודכן ${new Date(d.updated).toLocaleString("he-IL",{dateStyle:"short",timeStyle:"short"})}</span></div>
+  <div class="akpis"><div class="dkpi"><b>${d.visitors30||0}</b><span>גולשים שונים (30 יום)</span></div><div class="dkpi"><b>${sum(last30,2)}</b><span>פתיחות פריטים (30 יום)</span></div><div class="dkpi"><b>${sum(last30,3)}</b><span>לייקים (30 יום)</span></div><div class="dkpi"><b>${sum(last30,4)}</b><span>שיתופים וכרטיסים (30 יום)</span></div></div>
+  <div class="tgrid">
+    <section class="panel"><span class="eyebrow">Visitors</span><h3>גולשים ביום</h3>${cols(daily,1,"גולשים ביום, 60 יום")}</section>
+    <section class="panel"><span class="eyebrow">Item opens</span><h3>פתיחות פריטים ביום</h3>${cols(daily,2,"פתיחות פריטים ביום, 60 יום")}</section>
+    <section class="panel"><span class="eyebrow">Sources</span><h3>מאיפה מגיעים (30 יום)</h3>${hb(d.sources)}</section>
+    <section class="panel"><span class="eyebrow">Referrers</span><h3>אתרים מפנים</h3>${hb(d.referrers)}</section>
+    <section class="panel"><span class="eyebrow">Devices</span><h3>מכשירים</h3>${hb(d.devices)}<h3 style="margin-top:8px">לשוניות פופולריות</h3>${hb(d.tabs)}</section>
+    <section class="panel"><span class="eyebrow">Time of day</span><h3>שעות כניסה</h3><div class="cols" role="img" aria-label="כניסות לפי שעה">${hours.map(([h,v])=>`<i style="height:${v/hmx*100}%" data-tip="${h}: ${v}"></i>`).join("")}</div><div class="axisl"><span>00:00</span><span>23:00</span></div></section>
+  </div>
+  <section class="panel"><span class="eyebrow">Top content</span><h3>התוכן המוביל (30 יום)</h3>
+    <div class="tbl"><table><thead><tr><th>פריט</th><th>תאריך</th><th>צפיות</th><th>לייקים</th><th>שיתופים</th></tr></thead><tbody>
+    ${(d.top||[]).map(t=>`<tr><td>${esc(t.t)}</td><td class="n">${short(t.d)}</td><td class="n">${t.v}</td><td class="n">${t.l}</td><td class="n">${t.s}</td></tr>`).join("")||`<tr><td colspan="5">אין עדיין נתונים.</td></tr>`}</tbody></table></div></section>
+  <section class="panel linkgen"><span class="eyebrow">Campaign links</span><h3>קישורים למעקב לפי ערוץ</h3>
+    <p style="margin:0;color:var(--muted);font-size:14px">וואטסאפ לא תמיד מעביר מאיפה הגיעו. כשמפרסמים, השתמש בקישור עם תווית, והדשבורד יראה בדיוק מאיזה ערוץ נכנסו:</p>
+    ${[["קהילת הוואטסאפ","wa-community"],["לינקדאין","linkedin"],["ניוזלטר / מייל","newsletter"],["אתר סידביז","seedbiz-site"]].map(([l,s])=>`<p style="margin:4px 0">${l}: <code>${SITE}?src=${s}</code></p>`).join("")}
+    <p style="margin:6px 0 0;color:var(--muted);font-size:13px">כדי שהכניסות שלך לא ייספרו: פתח פעם אחת בכל מכשיר את <code>${SITE}?notrack=1</code></p></section>`;
+}
+
+window.addEventListener("hashchange",()=>{const v=route();if(v!=="today")track("tab",{tab:v})});
 /* ---------- boot ---------- */
 let ALLDAYS=[],LOADED={},RAW={},fullLoaded=false,IDX={};
 function loadDays(list){return Promise.all(list.filter(d=>!LOADED[d]).map(d=>fetch("days/"+d+".json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{LOADED[d]=1;if(j)RAW[d]=j}).catch(()=>{})))}
 function rebuild(noRender){
   const rows=[COLS],ins=[["d","n","h","t","l"]];
   Object.keys(RAW).sort().forEach(d=>{const day=RAW[d];
-    (day.items||[]).forEach(r=>rows.push([r[0],day.date,r[1],r[2],r[3],r[4],r[5]||"",r[6],r[7],"","","",r[8],r[9],r[10]||""]));
+    (day.items||[]).forEach(r=>rows.push([r[0],day.date,r[1],r[2],r[3],r[4],r[5]||"",r[6],r[7],"","","",r[8],r[9],r[10]||"",r[11]||""]));
     (day.insights||[]).forEach(x=>ins.push([day.date,x[0],x[1],x[2],x[3]]));});
   window.__noRender=!!noRender; ingestInsights({values:ins}); ingest({values:rows,updated:IDX.updated}); window.__noRender=false;
   const sel=$("#datesel");sel.innerHTML=ALLDAYS.slice().reverse().map(d=>`<option value="${d}">${short(d)}</option>`).join("");if(currentDate)sel.value=currentDate;
@@ -527,6 +880,11 @@ render();
     await loadDays(want);
     if(want.length===ALLDAYS.length)fullLoaded=true;
     rebuild(false);
+    TRK.url=IDX.track||"";track("visit",{tab:route()});flushTrack();
+    const J=f=>fetch(f,{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null);
+    J("stats.json").then(j=>{if(j&&j.items){STATS=j;if(route()==="today")render()}});
+    J("benchmarks.json").then(j=>setBench(j||[],false));
+    J("deals.json").then(j=>setDeals(j||[],false));
   }catch(e){showStatus("warn","לא הצלחתי לטעון את התקצירים. נסה לרענן את העמוד.")}
 })();
 })();
